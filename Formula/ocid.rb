@@ -4,8 +4,8 @@
 class Ocid < Formula
   desc "Local-first, peer-to-peer distribution of OCI container images powered by iroh"
   homepage "https://github.com/safonas/ocid"
-  url "https://github.com/safonas/ocid/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "ee483f7a5608da6beb43d90bd172977b39e4c9fce528f95f03cf383214f4a6be"
+  url "https://github.com/safonas/ocid/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "5cd1ed21d5e120e5bd318087f0dac53497e92bc6c8868d5b1984eb72e8e31e85"
   license "GPL-3.0-or-later"
   head "https://github.com/safonas/ocid.git", branch: "main"
 
